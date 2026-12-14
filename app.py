@@ -12,10 +12,11 @@ def tim_lop(ma_lop):
             return item
     return None
 
-
 def dang_ky(ma_lop, ma_sv):
     lop_hoc = tim_lop(ma_lop)
     if lop_hoc is None:
+        return False
+    if len(lop_hoc["ds_sv"]) >= lop_hoc["si_so"] or ma_sv in lop_hoc["ds_sv"]:
         return False
     lop_hoc["ds_sv"].append(ma_sv)
     return True
