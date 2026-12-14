@@ -1,2 +1,10 @@
-# skill-class-25S1020014
-Chương trình quản lý đăng ký lớp kỹ năng bằng Python
+\# Quản lý đăng ký lớp kỹ năng
+
+
+
+\- Họ tên: LÊ VY CẦM
+
+\- Mã sinh viên: 25S1020014
+
+\- Lớp: TIN 2A
+
