@@ -6,9 +6,20 @@ lop = [
     {"ma": "L03", "ten": "Thiết kế đồ họa", "si_so": 2, "ds_sv": []},
 ]
 
+def tim_lop(ma_lop):
+    for item in lop:
+        if item["ma"] == ma_lop:
+            return item
+    return None
 
 def dang_ky(ma_lop, ma_sv):
-    pass
+    lop_hoc = tim_lop(ma_lop)
+    if lop_hoc is None:
+        return False
+    if len(lop_hoc["ds_sv"]) >= lop_hoc["si_so"] or ma_sv in lop_hoc["ds_sv"]:
+        return False
+    lop_hoc["ds_sv"].append(ma_sv)
+    return True
 
 
 def xem_lop():
